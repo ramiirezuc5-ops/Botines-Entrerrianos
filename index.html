@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BOTINES ENTRERRIANOS— Botines de Élite</title>
+    <meta name="description"
+        content="Botines premium para jugadores exigentes. Calidad, diseño y rendimiento en cada paso." />
+        <!-- Scripts -->
+    <script defer src="./JS/main.js"></script>
+    <script defer src="./JS/carrito.js"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./CSS/style.css" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════════
+        HEADER
+    ═══════════════════════════════════════════ -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__inner">
+
+                <!-- Logo -->
+                <a href="index.html" class="header__logo">BOTINES ENTRERRIANOS</a>
+
+                <!-- Nav -->
+                <nav class="header__nav">
+                    <a href="index.html">Inicio</a>
+                    <a href="#coleccion">Colección</a>
+                    <a href="#marcas">Marcas</a>
+                    <a href="#nosotros">Nosotros</a>
+                </nav>
+
+                <!-- Actions -->
+                <div class="header__actions">
+                    <a href="carrito.html" class="cart-btn" id="cartBtn" aria-label="Ver carrito">
+                        🛒 <span>Carrito</span>
+                        <span class="cart-btn__badge" id="cartBadge">0</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════
+        HERO
+    ═══════════════════════════════════════════ -->
+    <section class="hero">
+        <div class="hero__bg"></div>
+
+        <div class="hero__content container">
+            <div class="hero__eyebrow">
+                <span class="t-label">Nueva Colección 2025</span>
+            </div>
+
+            <h1 class="hero__title t-display">
+                El Juego<br />
+                Empieza en<br />
+                <em>Tus Pies</em>
+            </h1>
+
+            <p class="hero__desc">
+                Botines diseñados para quienes no aceptan el segundo lugar.
+                Tecnología de punta, cuero premium y estilo que habla por sí solo.
+            </p>
+
+            <div class="hero__cta">
+                <a href="#coleccion" class="btn btn--primary btn--lg">
+                    Ver Colección
+                </a>
+                <a href="#nosotros" class="btn btn--ghost btn--lg">
+                    Nuestra Historia
+                </a>
+            </div>
+
+            <div class="hero__stats">
+                <div class="hero__stat">
+                    <div class="hero__stat-num">4.9★</div>
+                    <div class="hero__stat-label">Valoración</div>
+                </div>
+                <div class="hero__stat">
+                    <div class="hero__stat-num">12K+</div>
+                    <div class="hero__stat-label">Clientes</div>
+                </div>
+                <div class="hero__stat">
+                    <div class="hero__stat-num">48h</div>
+                    <div class="hero__stat-label">Envío Rápido</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__visual">
+            <div class="hero__visual-inner">
+                <div class="hero__img-placeholder">👟</div>
+            </div>
+            <div class="hero__float-tag hero__float-tag--new">Nuevo</div>
+        </div>
+
+        <div class="hero__scroll-hint">
+            <span>↓</span>
+            <span>Explorar</span>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+        FEATURES BAR
+    ═══════════════════════════════════════════ -->
+    <section class="features section" style="padding-block: 0;">
+        <div class="container">
+            <div class="grid-4">
+                <div class="feature-card">
+                    <div class="feature-card__icon">🚚</div>
+                    <div>
+                        <div class="feature-card__title">Envío en 48h</div>
+                        <div class="feature-card__desc">Recibí tu pedido en menos de dos días hábiles.</div>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">↩️</div>
+                    <div>
+                        <div class="feature-card__title">Devolución 30 días</div>
+                        <div class="feature-card__desc">Sin preguntas, sin complicaciones.</div>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">🔒</div>
+                    <div>
+                        <div class="feature-card__title">Pago Seguro</div>
+                        <div class="feature-card__desc">Encriptación SSL en cada transacción.</div>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">🌟</div>
+                    <div>
+                        <div class="feature-card__title">Garantía Premium</div>
+                        <div class="feature-card__desc">Calidad certificada en todos nuestros modelos.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+        COLECCIÓN
+    ═══════════════════════════════════════════ -->
+    <section class="section" id="coleccion">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="t-label">Catálogo</span>
+                <h2 class="section-title t-display">Nuestra Colección</h2>
+                <p class="section-desc">Modelos seleccionados para cada tipo de jugador y ocasión.</p>
+            </div>
+
+            <!-- Filtros -->
+            <div class="filters" id="filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="futbol">Fútbol</button>
+                <button class="filter-btn" data-filter="indoor">Indoor</button>
+                <button class="filter-btn" data-filter="urbano">Urbano</button>
+                <button class="filter-btn" data-filter="sale">Ofertas</button>
+            </div>
+
+            <!-- Productos -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Renderizado por main.js -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+        BANNER CTA
+    ═══════════════════════════════════════════ -->
+    <section class="section" id="nosotros">
+        <div class="container">
+            <div class="banner fade-up">
+                <span class="t-label">Oferta Especial</span>
+                <h2 class="banner__title t-display">
+                    20% OFF en tu<br />primera compra
+                </h2>
+                <p class="banner__desc">
+                    Usá el código <strong style="color:var(--clr-accent)">SOLE20</strong> al momento del pago
+                    y llevate tus botines con descuento exclusivo.
+                </p>
+                <a href="#coleccion" class="btn btn--primary btn--lg">Aprovechar Oferta</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+        FOOTER
+    ═══════════════════════════════════════════ -->
+    <footer class="footer" id="marcas">
+        <div class="container">
+            <div class="footer__grid">
+
+                <div>
+                    <div class="footer__brand-name">BOTINES<span>ENTRERRIANO</span></div>
+                    <p class="footer__brand-desc">
+                        Equipamos a jugadores apasionados desde 2018.
+                        Calidad y estilo sin compromiso.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="footer__col-title">Tienda</div>
+                    <ul class="footer__links">
+                        <li><a href="#coleccion">Colección</a></li>
+                        <li><a href="#coleccion">Ofertas</a></li>
+                        <li><a href="#">Novedades</a></li>
+                        <li><a href="#">Marcas</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer__col-title">Ayuda</div>
+                    <ul class="footer__links">
+                        <li><a href="#">Envíos</a></li>
+                        <li><a href="#">Devoluciones</a></li>
+                        <li><a href="#">Talle</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer__col-title">Legal</div>
+                    <ul class="footer__links">
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+                <span>© 2025 SOLE PRO. Todos los derechos reservados.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="alert">
+        <div class="toast__icon" id="toastIcon">✅</div>
+        <div>
+            <div class="toast__msg" id="toastMsg">¡Agregado al carrito!</div>
+            <div class="toast__sub" id="toastSub"></div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
